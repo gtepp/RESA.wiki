@@ -8,23 +8,23 @@ This script was designed to be run as a cron job. It reads in parameters from a 
 
 Currently, I have the cron jobs running via a bash script in the following format. Note that lines which write out the times are optional as are the lines pertaining to error messaging.
 
-`#! /bin/bash
+> `#! /bin/bash`
 
-/Applications/MATLAB_R2016b.app/bin/matlab -nodesktop -nodisplay -nosplash <<EOF
-disp(['Current time: ' datestr(now) ' AKDT.'])
-try
-paramfile = '/Users/username/Documents/Alarm_folder/Parameters/volcano.txt';
-RESA_cron
-disp(['Current time: ' datestr(now) ' AKDT.'])
-catch excep
-setpref('Internet','E_mail','volc_eventseq.alarm@host.ext');
-disp(' ')
-disp('Script did not run successfully.')
-disp(' ')
-disp(['Error: ' excep.message ' at line ' num2str(excep.stack(1).line)])
-disp(['Current time: ' datestr(now) ' AKDT.'])
-sendtochk = {'email@host.ext'};
-sendmail(sendtochk,'Volcano RESA Failure',['RESA failed to successfully run at ' datestr(now) ' AKDT.' 10 10 'Error:  excep.message ' at line ' num2str(excep.stack(1).line)]);
-end
-exit
-EOF`
+> `/Applications/MATLAB_R2016b.app/bin/matlab -nodesktop -nodisplay -nosplash <<EOF`
+> `disp(['Current time: ' datestr(now) ' AKDT.'])`
+> `try`
+> `paramfile = '/Users/username/Documents/Alarm_folder/Parameters/volcano.txt';`
+> `RESA_cron`
+> `disp(['Current time: ' datestr(now) ' AKDT.'])`
+> `catch excep`
+> `setpref('Internet','E_mail','volc_eventseq.alarm@host.ext');`
+> `disp(' ')`
+> `disp('Script did not run successfully.')`
+> `disp(' ')`
+> `disp(['Error: ' excep.message ' at line ' num2str(excep.stack(1).line)])`
+> `disp(['Current time: ' datestr(now) ' AKDT.'])`
+> `sendtochk = {'email@host.ext'};`
+> `sendmail(sendtochk,'Volcano RESA Failure',['RESA failed to successfully run at ' datestr(now) ' AKDT.' 10 10 'Error:  excep.message ' at line ' num2str(excep`.stack(1).line)]);`
+> `end`
+> `exit`
+> `EOF`
