@@ -8,7 +8,7 @@ This script was designed to be run as a cron job. It reads in parameters from a 
 
 Currently, I have the cron jobs running via a bash script in the following format. Note that lines which write out the times are optional as are the lines pertaining to error messaging.
 
-`#! /bin/bash`
+`#! /bin/bash
 
 /Applications/MATLAB_R2016b.app/bin/matlab -nodesktop -nodisplay -nosplash <<EOF
 disp(['Current time: ' datestr(now) ' AKDT.'])
