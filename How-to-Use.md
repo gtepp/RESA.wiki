@@ -12,11 +12,17 @@ Currently, I have the cron jobs running via a bash script in the following forma
 
 > /Applications/MATLAB_R2016b.app/bin/matlab -nodesktop -nodisplay -nosplash <<EOF
 > disp(['Current time: ' datestr(now) ' AKDT.'])
+
 > try
+
 > paramfile = '/Users/username/Documents/Alarm_folder/Parameters/volcano.txt';
+
 > RESA_cron
+
 > disp(['Current time: ' datestr(now) ' AKDT.'])
+
 > catch excep
+
 > setpref('Internet','E_mail','volc_eventseq.alarm@host.ext');
 > disp(' ')
 > disp('Script did not run successfully.')
