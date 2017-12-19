@@ -1,3 +1,6 @@
+# Dependencies
+The RESA uses the GISMO toolbox for MatLab (https://github.com/geoscience-community-codes/GISMO). The current scripts are written for use with the original GISMO (r362); however, changes to work with the newest GISMO should be minimal and may be added in the future.
+
 # RESA Retro
 This script can be run directly in Matlab and can use data from a Winston Waveserver, irisFetch, or files in SAC, CSS, or generic binary format (additional file formats could be added). The parameters are hard-wired at the top of the script.
 
