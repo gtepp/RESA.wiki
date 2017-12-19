@@ -1,9 +1,7 @@
-How to Use
-
-## RESA Retro
+# RESA Retro
 This script can be run directly in Matlab and can use data from a Winston Waveserver, irisFetch, or files in SAC, CSS, or generic binary format (additional file formats could be added). The parameters are hard-wired at the top of the script.
 
-## RESA Cron
+# RESA Cron
 This script was designed to be run as a cron job. It reads in parameters from a text file and saves template waveforms and other necessary information to additional files.
 
 Currently, I have the cron jobs running via a bash script in the following format. Note that lines which write out the times are optional as are the lines pertaining to error messaging.
