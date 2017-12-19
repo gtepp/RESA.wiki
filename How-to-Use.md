@@ -11,11 +11,9 @@ Currently, I have the cron jobs running via a bash script in the following forma
 > #! /bin/bash
 
 > /Applications/MATLAB_R2016b.app/bin/matlab -nodesktop -nodisplay -nosplash <<EOF
-> disp(['Current time: ' datestr(now) ' AKDT.'])
-
-> try
-
-> paramfile = '/Users/username/Documents/Alarm_folder/Parameters/volcano.txt';
+disp(['Current time: ' datestr(now) ' AKDT.'])
+try
+paramfile = '/Users/username/Documents/Alarm_folder/Parameters/volcano.txt';
 
 > RESA_cron
 
