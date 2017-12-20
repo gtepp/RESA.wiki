@@ -14,3 +14,4 @@ The next step is to determine whether any of the templates are a sequence. Seque
 ## 4) Send Notification (if applicable)
 If the alarm is "off" and at least a minimum number stations have been flagged with a sequence, then the alarm is turned "on" and a text/email notification is sent. The same happens if the alarm is "on" and the number of stations drops below the threshold.
 
+![RESA Algorithm Diagram](https://github.com/gtepp/RESA/blob/master/RESA_flowchart.png)
