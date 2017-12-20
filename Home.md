@@ -1,6 +1,6 @@
 Welcome to the RESA wiki!
 
-About RESA
+# About RESA
 
 The RESA was designed to alert users to sequences of repeating events that sometimes occur during volcanic activity. These sequences may precede eruptions, so the RESA was created to provide automatic early detection and short-term warning of possible eruptions. However, the RESA is capable of detecting and alerting on any type of repeating activity, including that sometimes preceding landslides/avalanches and repetitive small explosions.
 
