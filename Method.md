@@ -1,5 +1,7 @@
 The idea behind the RESA is to use a standard detector (e.g., STA/LTA) to find events and then apply a correlation-matching algorithm to identify repeating events. Once a sequence has been identified in progress on a minimum number of stations, an alert notification is sent to specified recipients. 
 
+![RESA Algorithm Diagram](https://github.com/gtepp/RESA/blob/master/RESA_flowchart.png)
+
 ## 1) Event Detection (STA/LTA)
 The RESA starts by detecting events on the chosen time interval (i.e., how often it runs for real-time). This is currently done with a short-term average/long-term average detector, but it could be replaced by something better.
 
@@ -13,5 +15,3 @@ The next step is to determine whether any of the templates are a sequence. Seque
 
 ## 4) Send Notification (if applicable)
 If the alarm is "off" and at least a minimum number stations have been flagged with a sequence, then the alarm is turned "on" and a text/email notification is sent. The same happens if the alarm is "on" and the number of stations drops below the threshold.
-
-![RESA Algorithm Diagram](https://github.com/gtepp/RESA/blob/master/RESA_flowchart.png)
